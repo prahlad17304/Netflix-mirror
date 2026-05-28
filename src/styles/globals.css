@@ -1,0 +1,29 @@
+:root {
+  --netflix-black: #111;
+  --netflix-red: #e50914;
+  --netflix-white: #fff;
+  --netflix-gray: #aaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: var(--netflix-black);
+  color: var(--netflix-white);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar for horizontal rows */
+.row__posters::-webkit-scrollbar {
+  display: none;
+}
+
+.row__posters {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
